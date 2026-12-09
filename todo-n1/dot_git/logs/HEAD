@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 73f56422569be611ab6a562fb488bb85bcc84e96 Nam <nam@example.com> 1796951400 +0700	commit (initial): Báo cáo riêng: quá hạn và sắp đến hạn (4/4 test)
+73f56422569be611ab6a562fb488bb85bcc84e96 3fa22fbc5b4d0cca4cd8077e3a19473e6e4e4976 domanh09012006 <doducmanh09012006@gmail.com> 1796784848 +0700	commit: Bước 1: Đổi tên trường owner thành assignee
+3fa22fbc5b4d0cca4cd8077e3a19473e6e4e4976 2449320515c9732fedde07b5a4926b650eb716ce domanh09012006 <doducmanh09012006@gmail.com> 1796784870 +0700	commit: Bước 2: Thêm Ánh vào danh sách thành viên nhóm
+2449320515c9732fedde07b5a4926b650eb716ce ecf8ebd23ecda29f6af29557ecdcb597306216fb domanh09012006 <doducmanh09012006@gmail.com> 1796784930 +0700	commit: Bước 3: Thêm phần Việc chưa giao ở cuối báo cáo chung
